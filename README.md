@@ -1,8 +1,8 @@
 # 2027 人工智能实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的人工智能方向的实习岗位，共 184 个，每天自动更新。
+最近 30 天企业官网新发布的人工智能方向的实习岗位，共 185 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_ai_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -51,19 +51,24 @@
 ## 目录
 
 - [大模型算法](#大模型算法)（74）
-- [算法工程师](#算法工程师)（21）
-- [算法研究员](#算法研究员)（12）
-- [图像算法](#图像算法)（12）
-- [高性能计算工程师](#高性能计算工程师)（10）
-- [机器学习](#机器学习)（8）
-- [规控算法](#规控算法)（6）
+- [算法工程师](#算法工程师)（20）
+- [算法研究员](#算法研究员)（13）
+- [高性能计算工程师](#高性能计算工程师)（11）
+- [图像算法](#图像算法)（10）
+- [规控算法](#规控算法)（7）
+- [机器学习](#机器学习)（7）
 - [推荐算法](#推荐算法)（5）
-- [其他](#其他)（36）
+- [其他](#其他)（38）
 
 ## 大模型算法
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 博世 | VLM/VLA泊车功能算法实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216563.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
+| 罗伯特·博世 | AI软件工程平台实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216561.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
+| 博世 | WAM/VLA算法实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216555.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
+| 中国平安 | 算法助理工程师 | 深圳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216358.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
+| 哔哩哔哩 | 数据科学实习生 | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216017.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 滴滴 | 算法实习生-国际化-日常实习【MJ021060】 | 上海 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213925.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 亚信科技 | 数学算法开发技术类实习生_运营商服务事业群 | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213893.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 阿里巴巴 | 业务技术-AI Agent优化工程师-天猫app技术 | 杭州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213723.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
@@ -109,7 +114,6 @@
 | 宁德时代科学通用人工智能学院 | 科学通用人工智能基础研究-校招生 | 北京、上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 思特威 | 大模型算法实习生 | 上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1197533.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 影石Insta360 | 大模型算法实习生 | 深圳 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194241.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
-| 小米 | 感知算法实习生 | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194740.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 上海人工智能实验室 | 【实习】智能体能力对齐实习生-智能体系统中心 | 上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1196071.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 蚂蚁集团 | 研究型实习生-大模型个性化引擎 | 北京、上海、杭州 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192366.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 中国平安 | 大模型应用算法实习生 | 深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193055.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
@@ -134,15 +138,13 @@
 | 抖音集团 | 大模型对话安全策略（Agent提效方向）实习生 - 内容质量与数据服务平台 | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1180443.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 贝壳 | Agent算法工程师【实习】(J73271) | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179277.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 | 阶跃星辰 | 【Intern】LLM Agent算法工程师（Personal Agent 方向） | — | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178761.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
-| 贵州省人工智能实验室 | 贵州省人工智能实验室-算法实习生 | 贵阳 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174199.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
-| 商汤科技 | 多模态理解生成算法实习生（空间智能） | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175671.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
-| 百度集团 | 大模型算法工程师（J107512） | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174097.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
-| 它石智航 | 具身智能模型算法实习生 | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172887.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%AE%97%E6%B3%95) |
 
 ## 算法工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 罗伯特·博世 | AI Agent应用开发实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216547.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 波克 | 用增算法实习生 | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 阿里巴巴 | 业务技术-AI应用研发工程师-场景智能 | 杭州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 淘天集团 | 业务技术-AI应用算法工程师-运筹优化方向 | 杭州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 深势科技 | 有机化学研究实习生（AI 科研工具开发方向） | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211163.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
@@ -151,10 +153,8 @@
 | 联通数据智能 | 具身智能研发工程师-实习(R10096) | 杭州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209109.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 联通数据智能 | 具身智能研发工程师-实习(R10096) | 杭州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209032.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 小米 | 算法实习生-2027届 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206623.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| Siemens Digital Industries Software | Student Intern- | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206363.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 美团 | 网约车技术-交易策略算法实习生 | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204564.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 小米 | 运动健康算法工程师-实习 | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204220.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| ABB | AI赋能工程师-实习生 | 厦门 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 雄安人才服务 | 算法实习生（代招） | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 蔚来 | 冬季实习-算法工程师 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209345.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 蔚来 | 冬季实习-算法工程师 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
@@ -163,7 +163,6 @@
 | 英搏尔 | AI实习生（eVTOL） | 珠海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187479.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 零跑汽车 | 卓越实习-热管理算法工程师(J18571) | 杭州 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1190242.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 零跑汽车 | 卓越实习生-智能驾驶AI工程师(J18559) | 杭州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183423.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 博世 | 深度学习数据应⽤⽅向战略实习生 CR | — | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 算法研究员
 
@@ -178,31 +177,16 @@
 | Tencent | World Model Research Intern 108440 | — | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1214873.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 吉利汽车集团 | 企业智能实习生 | 宁波 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207516.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 蚂蚁集团 | 研究型实习生-企业场景下的A2A协作安全风险研究 | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207165.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
+| MiniMax | AI for Science 实习生（数学 / 物理） | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1215358.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 聚宽投资 | AI算法实习生(暑期) | 上海、北京、广州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1200066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 蚂蚁集团 | 研究型实习生-面向 灵影Device OS 的多类型端侧小模型与端云协同智能体应用研究 | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1187297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
 | UniXAI优理奇 | 算法研究员（博士-VLA/WAM方向）(J10120) | 苏州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1191452.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6%E5%91%98) |
-
-## 图像算法
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 吉利汽车 | 多模态算法实习生 | 苏州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 博世 | 计算机视觉算法研发工程师-CR | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 美团 | 静态感知实习生 | 北京 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197784.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| Momenta | 自动驾驶算法实习生(OCC Autolabel 模型方向) | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194763.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 莉莉丝 | AIGC实习生 | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185552.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 自变量机器人 | 【实习】感知算法实习生 | 深圳 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| Apple | Computer Vision / Machine Learning Intern (Video Reasoning & Photography Intelligence) | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187597.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 合合信息 | 图像算法实习生-滤镜优化(J14677) | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189591.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 安克创新 | AI感知算法实习生 | 深圳 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1183918.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 博世 | AI Development Intern-PT | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1185514.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 北京航天世景信息技术 | 实习生（遥感算法工程师AI） | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1185969.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
-| 博世 | 计算机视觉应⽤开发⼯程师 （战略实习⽣）CR | 上海 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183275.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
 
 ## 高性能计算工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 太初元碁 | 深度学习系统实习生（27、28届） | 杭州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 快手 | 大模型高性能与分布式计算实习生-【可灵】 | 上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 小红书 | 大模型 AI Infra 研发实习生（国产算力 & Infra RSI 方向） | 北京、上海 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 字节跳动 | AI数据策略工程实习生（大模型推理部署优化方向） - 模型数据工程 | 北京、上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1203973.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88) |
@@ -214,29 +198,44 @@
 | 佳期投资 | 2027【Tech实习岗】Machine Learning Engineer - 上海 | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190095.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 佳期投资 | 2027【Tech实习岗】Machine Learning Engineer - 北京 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190099.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%AB%98%E6%80%A7%E8%83%BD%E8%AE%A1%E7%AE%97%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
+## 图像算法
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 博世 | 静态环境认知算法实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 吉利汽车 | 多模态算法实习生 | 苏州 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 美团 | 静态感知实习生 | 北京 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197784.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| Momenta | 自动驾驶算法实习生(OCC Autolabel 模型方向) | 北京 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194763.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 莉莉丝 | AIGC实习生 | 上海 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185552.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 自变量机器人 | 【实习】感知算法实习生 | 深圳 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| Apple | Computer Vision / Machine Learning Intern (Video Reasoning & Photography Intelligence) | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187597.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 合合信息 | 图像算法实习生-滤镜优化(J14677) | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1189591.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 安克创新 | AI感知算法实习生 | 深圳 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1183918.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+| 北京航天世景信息技术 | 实习生（遥感算法工程师AI） | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1185969.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E5%9B%BE%E5%83%8F%E7%AE%97%E6%B3%95) |
+
+## 规控算法
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 博世 | ADAS核心算法优化实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216559.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+| 博世 | AI参数自动优化算法实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216553.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+| 逐际动力 | 灵巧手算法实习生 | 深圳、香港 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207762.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+| 蔚来 | 冬季实习-运动控制工程师 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209352.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+| 蔚来 | 冬季实习-运动控制工程师 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209124.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+| 美团 | 软件交付决策规划实习生 | 北京、深圳 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197779.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+| 上海希夕智能科技 | 机器人控制开发工程师（实习生） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1191408.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
+
 ## 机器学习
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 宁德时代 | AI for Science 实习生 - 聚合物 AI 基础模型与生成式设计 | 上海 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213071.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
-| 快手 | 应用算法实习生（增长方向） | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205414.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
 | 超聚变 | 储能EMS算法工程师 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
 | 滴滴 | 日常实习-算法实习生-花小猪打车【MJ021015】 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202570.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
 | 聚宽投资 | AI算法实习生(寒假/春季) | 上海、北京、广州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1200065.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
 | 自变量机器人 | 【实习】VLA/WAM触觉操作算法工程师 | 深圳 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186537.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
 | 英搏尔 | AI实习生（电驱） | 珠海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187478.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
 | 永卓控股 | 【2027届校招】电价预测实习生 | 上海、苏州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0) |
-
-## 规控算法
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 逐际动力 | 灵巧手算法实习生 | 深圳、香港 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207762.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
-| 蔚来 | 冬季实习-运动控制工程师 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209352.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
-| 蔚来 | 冬季实习-运动控制工程师 | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1209124.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
-| 美团 | 软件交付决策规划实习生 | 北京、深圳 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197779.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
-| 上海希夕智能科技 | 机器人控制开发工程师（实习生） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1191408.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
-| 创客工场 | 路径规划算法实习生 | 深圳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1179730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%A7%84%E6%8E%A7%E7%AE%97%E6%B3%95) |
 
 ## 推荐算法
 
@@ -252,9 +251,10 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 罗伯特·博世 | AI系统工程实习生_XC | 苏州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
+| 月之暗面 | 月之暗面 Product Engineer Intern（AI Agent方向）实习生 | — | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215783.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 月之暗面 | AI Taste Mentor实习生 | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 拓竹 | AI FDE实习生 | 深圳 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213112.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
-| 哔哩哔哩 | 音频标注POC实习生 | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211601.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 哔哩哔哩 | AIGC 创作与评测实习生（音频方向） | 上海 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211602.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 佛瑞亚 | 上海实习-FCM-AI 产品/自动化工程师（上海） | 上海 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 卡奥斯 | AI应用开发实习生 | 青岛 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207474.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
@@ -263,6 +263,7 @@
 | 海信 | 知识管理实习生(J46965) | 青岛 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204303.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 超聚变 | AI应用开发工程师 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205085.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 超聚变 | FDE工程师（实习） | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
+| 小米 | 大模型应用研发工程师 | 武汉 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1215353.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | 汇丰银行 | 中国学生计划-Intern CSP TECH | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199077.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | syensqo | Finance AI FDE Intern | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1207804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
 | Synopsys | AI Agent Evaluation Intern | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1204521.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=other) |
@@ -281,13 +282,13 @@
 | Momenta | APA系统研发实习生 | 苏州、北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1185768.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | Momenta | APA系统研发实习生 | 苏州、北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1185751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 上汽集团 | 具身智能实习生 | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1181633.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 快手 | AI搜多模态算法实习生-【OneSearch】 | 杭州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216354.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%90%9C%E7%B4%A2%E7%AE%97%E6%B3%95) |
+| 百度 | NLP算法工程师（J107679） | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%90%9C%E7%B4%A2%E7%AE%97%E6%B3%95) |
+| 百度 | 搜索广告策略算法实习生（J107908） | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209582.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%90%9C%E7%B4%A2%E7%AE%97%E6%B3%95) |
 | 宁德时代 | AI for Science 实习生 - 3D 分子生成与电解液分子设计 | 上海 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213073.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0) |
 | 超聚变 | 智能运维算法工程师 | — | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205088.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0) |
 | 中国平安 | 算法助理工程师（AI风控方向） | 深圳 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210168.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%A3%8E%E6%8E%A7%E7%AE%97%E6%B3%95) |
 | 小米 | 算法实习生（风控和反作弊）-2027届 | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201957.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E9%A3%8E%E6%8E%A7%E7%AE%97%E6%B3%95) |
-| 百度 | NLP算法工程师（J107679） | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%90%9C%E7%B4%A2%E7%AE%97%E6%B3%95) |
-| 百度 | 搜索广告策略算法实习生（J107908） | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1209582.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%90%9C%E7%B4%A2%E7%AE%97%E6%B3%95) |
-| 携程 | 数据挖掘实习生 | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1168931.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_ai_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98) |
 
 ## 说明
 

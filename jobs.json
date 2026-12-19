@@ -1,7 +1,916 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216563,
+      "title": "VLM/VLA泊车功能算法实习生_XC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/9cd72cb2-39f0-4bd7-a0ca-48435341d104",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "人工智能",
+        "机器人工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机、人工智能、机器人等相关专业在读。",
+      "major_requirement": "计算机、人工智能、机器人等相关专业在读。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "PyTorch",
+        "大模型训练",
+        "微调",
+        "SFT",
+        "LoRA",
+        "RLHF",
+        "深度学习",
+        "计算机视觉基础",
+        "VLM",
+        "多模态大模型",
+        "实验设计",
+        "结果复现能力"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:25:20.484323"
+    },
+    {
+      "id": 1216561,
+      "title": "AI软件工程平台实习生_XC",
+      "company": "罗伯特·博世有限公司",
+      "brand": "罗伯特·博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/f8a7b4cb-d8f6-4470-9ffa-24df991ed703",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数学类",
+        "电子信息类",
+        "人工智能",
+        "自动化",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士学历，计算机科学与技术、软件工程、人工智能、自动化、电子信息、数学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "C/C++",
+        "编程基础与数据结构、算法功底",
+        "操作系统、计算机网络、数据库等计算机核心知识",
+        "常规软件开发流程",
+        "Git 等基础开发工具链",
+        "代码调试与问题排查能力",
+        "Prompt Engineering",
+        "RAG",
+        "Agent",
+        "Embedding",
+        "向量数据库"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:25:50.342410"
+    },
+    {
+      "id": 1216560,
+      "title": "静态环境认知算法实习生_XC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/fd0a0e31-0772-4eb9-af61-81fab768912a",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "图像算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "人工智能",
+        "自动化",
+        "机器人工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机、人工智能、自动化、机器人等相关专业在校生",
+      "major_requirement": "计算机、人工智能、自动化、机器人等相关专业在校生",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "PyTorch",
+        "模型训练或调试经验",
+        "算法分析能力",
+        "多视角几何与误差分析",
+        "感知模型训练与优化"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:25:40.310028"
+    },
+    {
+      "id": 1216559,
+      "title": "ADAS核心算法优化实习生_XC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/81b1dde5-a8aa-419e-838a-f7675e93a066",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "规控算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "数学类",
+        "人工智能",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "硕士及以上在读",
+      "major_requirement": "专业包括但不限于：人工智能、计算机、软件工程、自动化、数学等相关方向",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "行为预测、规划、决策相关架构和算法，如Transformer，RNN, LSTM, Diffusion Planner等",
+        "python和C++",
+        "脚本能力",
+        "工程习惯",
+        "软件开发交付的基本流程和相关工具"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:25:45.723191"
+    },
+    {
+      "id": 1216555,
+      "title": "WAM/VLA算法实习生_XC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/3205cc97-0338-4a38-908e-7b130ca14a88",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "人工智能",
+        "自动化",
+        "机器人工程",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "计算机科学、人工智能、自动化、机器人等相关专业硕士或博士在读。",
+      "major_requirement": "计算机科学、人工智能、自动化、机器人等相关专业硕士或博士在读。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "C++",
+        "PyTorch 深度学习框架",
+        "Linux 开发环境",
+        "Git 等版本控制工具",
+        "工程代码组织与实现能力",
+        "时序序列建模",
+        "主流生成/预测架构（Transformer、Diffusion、Flow Matching、Autoregressive 等）",
+        "端到端自动驾驶规划",
+        "World Model",
+        "模仿学习（IL）",
+        "强化学习（RL）",
+        "数据预处理",
+        "分布式训练",
+        "指标分析",
+        "性能调优",
+        "系统性 Debug"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:26:19.708897"
+    },
+    {
+      "id": 1216554,
+      "title": "AI系统工程实习生_XC",
+      "company": "罗伯特·博世有限公司",
+      "brand": "罗伯特·博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/357a13c5-bf0f-4c3d-9259-5505714052db",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "电子信息工程",
+        "人工智能",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "计算机、人工智能、软件工程、电子信息工程等相关专业本科或硕士应届毕业生。",
+      "major_requirement": "计算机、人工智能、软件工程、电子信息工程等相关专业本科或硕士应届毕业生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "智驾领域相关话题的AI应用和设计背景",
+        "机器学习、深度学习的基本原理和方法",
+        "Transformer架构",
+        "大语言模型关键技术",
+        "计算体系架构知识",
+        "数据结构和算法基础",
+        "系统设计和问题分析能力",
+        "Python",
+        "C",
+        "C++",
+        "Java",
+        "主流深度学习框架",
+        "AI Agent基本原理、架构及开发流程",
+        "文档撰写能力",
+        "英语读写能力"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:27:08.965162"
+    },
+    {
+      "id": 1216553,
+      "title": "AI参数自动优化算法实习生_XC",
+      "company": "博世集团",
+      "brand": "博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/a73522aa-0a95-40b0-a57d-29cd147034f7",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "规控算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": "硕士及以上在读.",
+      "major_requirement": "有控制工程/自动化/计算机AI机器学习大模型相关背景.",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "控制工程/自动化/计算机AI机器学习大模型相关背景",
+        "C/C++",
+        "Python语言",
+        "PID/LQR常用智驾控制算法",
+        "纵向动力学模型"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:26:26.062293"
+    },
+    {
+      "id": 1216547,
+      "title": "AI Agent应用开发实习生_XC",
+      "company": "罗伯特·博世有限公司（BOSCH）",
+      "brand": "罗伯特·博世",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/702f2bcd46aa08e819a9ef6dd7e6ba503ede01a0c27e702acb9314f1858e832a.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/384674b5-d80c-4a3c-8aff-e407ac410d41",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机相关专业本科/硕士在读，具备扎实编程基础（Python / Java / Go 任一）",
+      "major_requirement": "计算机相关专业本科/硕士在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "编程基础（Python / Java / Go 任一）",
+        "大模型应用开发范式",
+        "RAG",
+        "Agent",
+        "Function/Tool Calling 技术栈",
+        "LangChain / LangGraph 等框架",
+        "Agent 工具集成与状态管理"
+      ],
+      "posted_at": "2026-12-18T12:50:20",
+      "first_seen_at": "2026-12-18T21:22:01.017928",
+      "last_seen_at": "2026-12-18T21:26:22.712769"
+    },
+    {
+      "id": 1216358,
+      "title": "算法助理工程师",
+      "company": "平安集团",
+      "brand": "中国平安",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=22e7d0aca2743a1ebf580a7fbf0b0b27",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "电子信息类",
+        "人工智能",
+        "自动化",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "计算机、人工智能、软件、自动化、电子信息或相关专业本科及以上在读学生；",
+      "major_requirement": "计算机、人工智能、软件、自动化、电子信息或相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python/Java/Go/C/C++",
+        "常用数据结构、算法与设计模式",
+        "PyTorch等主流深度学习框架",
+        "模型训练、调优与实验复现",
+        "基本图像处理与计算机视觉知识及相关工具（如OpenCV）",
+        "目标检测、图像分割、图像分类等主流算法中的至少一类",
+        "大模型及Agent相关技术",
+        "Prompt工程",
+        "RAG",
+        "常用Agent框架（如LangChain等）",
+        "AI工具辅助开发"
+      ],
+      "posted_at": "2026-12-18T08:44:19",
+      "first_seen_at": "2026-12-18T21:00:45.854684",
+      "last_seen_at": "2026-12-18T21:02:33.298060"
+    },
+    {
+      "id": 1216106,
+      "title": "深度学习系统实习生（27、28届）",
+      "company": "太初元碁",
+      "brand": "太初元碁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nQfkl29L26q1Dl3MX3tPfGh.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tecorigin/47402#/job/93389043-d339-4659-a061-db491fa568bf",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "高性能计算工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "数学类",
+        "物理学类",
+        "计算机类",
+        "软件工程"
+      ],
+      "graduation_requirement": "深度学习系统实习生（27、28届）\n27届优先。",
+      "major_requirement": "计算机、软件工程、数学、物理、电子工程等相关专业，或者跨专业但学习能力强",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C/C++/python 等至少一种以上语言的编程",
+        "系统编程和调试经验",
+        "深度学习基本概念",
+        "深度学习框架"
+      ],
+      "posted_at": "2026-12-18T08:12:54",
+      "first_seen_at": "2026-12-18T20:40:43.058783",
+      "last_seen_at": "2026-12-18T20:42:19.303725"
+    },
+    {
+      "id": 1216017,
+      "title": "数据科学实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31777",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "大模型算法",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "数据科学",
+        "人工智能",
+        "计算机类",
+        "软件工程",
+        "数据科学与大数据技术",
+        "信息管理与信息系统"
+      ],
+      "graduation_requirement": "本科及以上在读，计算机、软件工程、人工智能、数据科学、统计学、数学、信息管理等相关专业优先。",
+      "major_requirement": "计算机、软件工程、人工智能、数据科学、统计学、数学、信息管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python语言",
+        "SQL基础",
+        "数据提取、清洗和分析",
+        "LLM相关原理与应用",
+        "prompt engineering",
+        "RAG",
+        "SFT",
+        "开源LLM",
+        "机器学习/NLP基础",
+        "文本分类",
+        "信息抽取",
+        "embedding召回",
+        "Spark",
+        "多模态内容理解",
+        "OCR文本",
+        "ASR语音",
+        "VLM",
+        "数据分析与统计基础",
+        "A/B实验",
+        "准确率召回率等评测指标",
+        "样本抽样与标注方法",
+        "评测方案",
+        "badcase分析",
+        "数据标注",
+        "标注规范",
+        "准召验证方案",
+        "badcase收集迭代机制",
+        "模型效果评测"
+      ],
+      "posted_at": "2026-12-18T04:19:37",
+      "first_seen_at": "2026-12-18T20:28:45.790455",
+      "last_seen_at": "2026-12-18T20:31:14.248537"
+    },
+    {
+      "id": 1215783,
+      "title": "月之暗面 Product Engineer Intern（AI Agent方向）实习生",
+      "company": "月之暗面",
+      "brand": "月之暗面",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/h5avuxkO5ri6yAN2FPoqG.ico",
+      "company_tags": [
+        "unicorn",
+        "ai_startup"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/moonshot/148507#/job/1b34d979-e8a5-4b25-a1c6-24deb41c9dd1",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "全栈落地能力",
+        "Vibe Coding 原生能力",
+        "Cursor、Claude Code、OpenClaw 等 AI 编程与 Agent 工具",
+        "代码能力",
+        "Harness Engineering 的核心思想",
+        "Prompt Engineering",
+        "Tool Use",
+        "Multi-Agent 编排"
+      ],
+      "posted_at": "2026-12-18T03:27:04",
+      "first_seen_at": "2026-12-18T19:55:02.440815",
+      "last_seen_at": "2026-12-18T19:56:53.654079"
+    },
+    {
+      "id": 1215078,
+      "title": "用增算法实习生",
+      "company": "波克",
+      "brand": "波克",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://boke.jobs.feishu.cn/581609/position/7720544603299907891/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "人工智能",
+        "自动化",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "教育背景：计算机、数学、统计学、人工智能、自动化等相关专业本科及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "机器学习、深度学习理论基础",
+        "Python、SQL等基本语言",
+        "pytorch等框架",
+        "特征工程、数据清洗"
+      ],
+      "posted_at": "2026-12-17T23:38:30.330000",
+      "first_seen_at": "2026-12-18T19:05:21.344671",
+      "last_seen_at": "2026-12-18T19:06:27.435956"
+    },
+    {
+      "id": 1216354,
+      "title": "AI搜多模态算法实习生-【OneSearch】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33817",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "搜索算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "人工智能",
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机、数学、人工智能或相关专业硕士及博士在读，有扎实的机器学习和NLP算法基础；",
+      "major_requirement": "计算机、数学、人工智能或相关专业硕士及博士在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "机器学习和NLP算法基础",
+        "LLM工程技术和方法",
+        "大模型的微调和评估方法",
+        "深度学习框架",
+        "TensorFlow",
+        "PyTorch",
+        "编程基础和代码实现能力"
+      ],
+      "posted_at": "2026-12-17T18:41:30",
+      "first_seen_at": "2026-12-18T21:00:23.718690",
+      "last_seen_at": "2026-12-18T21:03:02.841359"
+    },
     {
       "id": 1213071,
       "title": "AI for Science 实习生 - 聚合物 AI 基础模型与生成式设计",
@@ -57,7 +966,7 @@
       "skills": [],
       "posted_at": "2026-12-17T12:16:52",
       "first_seen_at": "2026-12-17T19:02:54.738632",
-      "last_seen_at": "2026-12-17T20:49:44.438969"
+      "last_seen_at": "2026-12-18T19:03:10.657474"
     },
     {
       "id": 1213073,
@@ -122,7 +1031,7 @@
       ],
       "posted_at": "2026-12-17T12:11:03",
       "first_seen_at": "2026-12-17T19:02:54.738632",
-      "last_seen_at": "2026-12-17T20:49:24.645394"
+      "last_seen_at": "2026-12-18T19:03:10.657474"
     },
     {
       "id": 1214205,
@@ -182,7 +1091,7 @@
       ],
       "posted_at": "2026-12-17T10:11:15",
       "first_seen_at": "2026-12-17T19:52:25.537411",
-      "last_seen_at": "2026-12-17T19:53:34.670748"
+      "last_seen_at": "2026-12-18T19:55:02.440815"
     },
     {
       "id": 1213925,
@@ -250,7 +1159,7 @@
       ],
       "posted_at": "2026-12-17T07:39:26",
       "first_seen_at": "2026-12-17T19:33:15.384698",
-      "last_seen_at": "2026-12-17T19:34:26.769770"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1213959,
@@ -310,7 +1219,7 @@
       ],
       "posted_at": "2026-12-17T06:48:42",
       "first_seen_at": "2026-12-17T19:35:14.967514",
-      "last_seen_at": "2026-12-17T19:36:41.222681"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1213893,
@@ -375,7 +1284,7 @@
       ],
       "posted_at": "2026-12-17T01:28:27",
       "first_seen_at": "2026-12-17T19:30:21.047604",
-      "last_seen_at": "2026-12-17T19:32:14.233059"
+      "last_seen_at": "2026-12-18T19:31:17.634069"
     },
     {
       "id": 1213720,
@@ -458,7 +1367,7 @@
       ],
       "posted_at": "2026-12-17T01:01:51",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-17T20:03:09.890753"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1213721,
@@ -515,7 +1424,7 @@
       ],
       "posted_at": "2026-12-17T01:01:50",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-17T20:02:14.941345"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1213723,
@@ -589,7 +1498,7 @@
       ],
       "posted_at": "2026-12-17T01:01:48",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-17T20:02:59.971830"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1213724,
@@ -659,7 +1568,7 @@
       ],
       "posted_at": "2026-12-17T01:01:47",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-17T20:02:58.301798"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1213725,
@@ -733,7 +1642,7 @@
       ],
       "posted_at": "2026-12-17T01:01:46",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-17T20:03:04.910851"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1213788,
@@ -793,7 +1702,7 @@
       ],
       "posted_at": "2026-12-17T01:00:43",
       "first_seen_at": "2026-12-17T19:24:21.031449",
-      "last_seen_at": "2026-12-17T19:26:22.434404"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1213112,
@@ -847,7 +1756,7 @@
       ],
       "posted_at": "2026-12-16T22:53:29.566000",
       "first_seen_at": "2026-12-17T19:03:15.239090",
-      "last_seen_at": "2026-12-17T19:05:27.919361"
+      "last_seen_at": "2026-12-18T19:05:04.083469"
     },
     {
       "id": 1213887,
@@ -895,7 +1804,7 @@
       ],
       "posted_at": "2026-12-16T21:42:14.916000",
       "first_seen_at": "2026-12-17T19:28:20.613668",
-      "last_seen_at": "2026-12-17T19:30:23.061527"
+      "last_seen_at": "2026-12-18T19:58:54.555701"
     },
     {
       "id": 1213927,
@@ -967,72 +1876,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:32:20.928280",
-      "last_seen_at": "2026-12-17T19:38:23.072528"
-    },
-    {
-      "id": 1211601,
-      "title": "音频标注POC实习生",
-      "company": "哔哩哔哩",
-      "brand": "哔哩哔哩",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://jobs.bilibili.com/campus/positions/31754",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "音乐表演",
-        "音乐学",
-        "作曲与作曲技术理论",
-        "录音艺术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "音乐背景：音乐学、音乐制作、录音艺术、作曲、音乐表演、声音设计等专业，或有系统的器乐、声乐、视唱练耳训练。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "器乐、声乐、视唱练耳训练",
-        "常见乐器、曲风、节奏、音色和旋律变化",
-        "混响、空间感、响度和失真",
-        "Audition、Logic Pro 或 Cubase 等工具",
-        "多模态模型训练数据构建",
-        "偏好评测",
-        "GSB 评测",
-        "试标验证",
-        "标注人员培训"
-      ],
-      "posted_at": "2026-12-16T12:12:11",
-      "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1211602,
@@ -1100,7 +1944,7 @@
       ],
       "posted_at": "2026-12-16T08:41:29",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1213334,
@@ -1170,7 +2014,7 @@
       ],
       "posted_at": "2026-12-16T02:27:09.550000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-17T20:32:18.570931"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1211364,
@@ -1232,7 +2076,7 @@
       ],
       "posted_at": "2026-12-16T00:07:30.410000",
       "first_seen_at": "2026-12-16T19:19:22.039775",
-      "last_seen_at": "2026-12-17T19:19:20.632573"
+      "last_seen_at": "2026-12-18T19:21:35.605894"
     },
     {
       "id": 1211305,
@@ -1293,7 +2137,7 @@
       ],
       "posted_at": "2026-12-16T00:07:30.410000",
       "first_seen_at": "2026-12-16T19:17:02.302643",
-      "last_seen_at": "2026-12-17T19:16:34.098276"
+      "last_seen_at": "2026-12-18T19:18:59.472146"
     },
     {
       "id": 1211365,
@@ -1353,7 +2197,7 @@
       ],
       "posted_at": "2026-12-16T00:05:21.269000",
       "first_seen_at": "2026-12-16T19:19:22.039775",
-      "last_seen_at": "2026-12-17T19:19:20.632573"
+      "last_seen_at": "2026-12-18T19:21:35.605894"
     },
     {
       "id": 1211306,
@@ -1414,7 +2258,7 @@
       ],
       "posted_at": "2026-12-16T00:05:21.269000",
       "first_seen_at": "2026-12-16T19:17:02.302643",
-      "last_seen_at": "2026-12-17T19:16:34.098276"
+      "last_seen_at": "2026-12-18T19:18:59.472146"
     },
     {
       "id": 1211163,
@@ -1479,7 +2323,7 @@
       ],
       "posted_at": "2026-12-15T22:24:14.981000",
       "first_seen_at": "2026-12-16T19:05:40.559618",
-      "last_seen_at": "2026-12-17T19:05:40.016696"
+      "last_seen_at": "2026-12-18T19:07:16.389598"
     },
     {
       "id": 1211598,
@@ -1537,7 +2381,7 @@
       ],
       "posted_at": "2026-12-15T19:12:56.647000",
       "first_seen_at": "2026-12-16T19:33:56.499109",
-      "last_seen_at": "2026-12-17T19:33:19.761820"
+      "last_seen_at": "2026-12-18T19:36:19.274742"
     },
     {
       "id": 1211594,
@@ -1595,7 +2439,7 @@
       ],
       "posted_at": "2026-12-15T19:12:56.647000",
       "first_seen_at": "2026-12-16T19:33:41.046101",
-      "last_seen_at": "2026-12-17T19:33:03.878457"
+      "last_seen_at": "2026-12-18T19:35:56.310507"
     },
     {
       "id": 1211966,
@@ -1662,7 +2506,7 @@
       ],
       "posted_at": "2026-12-15T19:05:41",
       "first_seen_at": "2026-12-16T20:09:35.475194",
-      "last_seen_at": "2026-12-17T19:30:21.047604"
+      "last_seen_at": "2026-12-18T19:31:17.634069"
     },
     {
       "id": 1214873,
@@ -1714,7 +2558,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-17T21:03:06.252424",
-      "last_seen_at": "2026-12-17T21:32:19.811040"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1209633,
@@ -1775,7 +2619,7 @@
       ],
       "posted_at": "2026-12-15T14:14:14",
       "first_seen_at": "2026-12-15T19:54:21.257648",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1209444,
@@ -1839,7 +2683,7 @@
       ],
       "posted_at": "2026-12-15T08:41:41",
       "first_seen_at": "2026-12-15T19:33:15.195717",
-      "last_seen_at": "2026-12-17T19:28:20.112987"
+      "last_seen_at": "2026-12-18T19:52:55.859694"
     },
     {
       "id": 1209446,
@@ -1913,7 +2757,7 @@
       ],
       "posted_at": "2026-12-15T06:00:12",
       "first_seen_at": "2026-12-15T19:33:15.195717",
-      "last_seen_at": "2026-12-17T19:28:20.112987"
+      "last_seen_at": "2026-12-18T19:52:55.859694"
     },
     {
       "id": 1209534,
@@ -1987,7 +2831,7 @@
       ],
       "posted_at": "2026-12-15T05:56:38",
       "first_seen_at": "2026-12-15T19:41:15.703367",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1210947,
@@ -2038,7 +2882,7 @@
       ],
       "posted_at": "2026-12-15T03:27:58",
       "first_seen_at": "2026-12-15T22:30:48.383560",
-      "last_seen_at": "2026-12-17T22:24:19.295985"
+      "last_seen_at": "2026-12-18T22:34:47.059031"
     },
     {
       "id": 1210108,
@@ -2091,7 +2935,7 @@
       ],
       "posted_at": "2026-12-15T03:24:04",
       "first_seen_at": "2026-12-15T20:45:14.584640",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1210168,
@@ -2153,7 +2997,7 @@
       ],
       "posted_at": "2026-12-15T03:15:10",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1209104,
@@ -2222,7 +3066,7 @@
       ],
       "posted_at": "2026-12-15T03:03:10.751000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-17T19:21:46.627187"
+      "last_seen_at": "2026-12-18T19:24:56.046371"
     },
     {
       "id": 1208626,
@@ -2288,7 +3132,7 @@
       ],
       "posted_at": "2026-12-15T02:51:37.684000",
       "first_seen_at": "2026-12-15T19:07:59.102787",
-      "last_seen_at": "2026-12-17T19:05:40.016696"
+      "last_seen_at": "2026-12-18T19:07:16.389598"
     },
     {
       "id": 1209315,
@@ -2350,7 +3194,7 @@
       ],
       "posted_at": "2026-12-15T02:06:48",
       "first_seen_at": "2026-12-15T19:24:57.976034",
-      "last_seen_at": "2026-12-17T19:22:41.368688"
+      "last_seen_at": "2026-12-18T19:23:20.511416"
     },
     {
       "id": 1209109,
@@ -2411,7 +3255,7 @@
       ],
       "posted_at": "2026-12-15T02:06:48",
       "first_seen_at": "2026-12-15T19:24:14.214164",
-      "last_seen_at": "2026-12-17T19:21:48.314552"
+      "last_seen_at": "2026-12-18T19:23:18.005588"
     },
     {
       "id": 1209032,
@@ -2473,7 +3317,7 @@
       ],
       "posted_at": "2026-12-15T02:06:48",
       "first_seen_at": "2026-12-15T19:22:22.750684",
-      "last_seen_at": "2026-12-17T19:20:20.690032"
+      "last_seen_at": "2026-12-18T19:21:02.859079"
     },
     {
       "id": 1209317,
@@ -2538,7 +3382,7 @@
       ],
       "posted_at": "2026-12-15T02:05:55",
       "first_seen_at": "2026-12-15T19:24:57.976034",
-      "last_seen_at": "2026-12-17T19:22:41.368688"
+      "last_seen_at": "2026-12-18T19:23:20.511416"
     },
     {
       "id": 1209111,
@@ -2603,7 +3447,7 @@
       ],
       "posted_at": "2026-12-15T02:05:55",
       "first_seen_at": "2026-12-15T19:24:14.214164",
-      "last_seen_at": "2026-12-17T19:21:48.314552"
+      "last_seen_at": "2026-12-18T19:23:18.005588"
     },
     {
       "id": 1209494,
@@ -2667,7 +3511,7 @@
       ],
       "posted_at": "2026-12-15T00:49:10.742000",
       "first_seen_at": "2026-12-15T19:37:16.869866",
-      "last_seen_at": "2026-12-17T19:34:30.479947"
+      "last_seen_at": "2026-12-18T19:37:00.945890"
     },
     {
       "id": 1210112,
@@ -2733,7 +3577,7 @@
       ],
       "posted_at": "2026-12-14T23:58:51",
       "first_seen_at": "2026-12-15T20:45:14.584640",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1208475,
@@ -2783,7 +3627,7 @@
       "skills": [],
       "posted_at": "2026-12-14T22:52:02.054000",
       "first_seen_at": "2026-12-15T19:01:17.025141",
-      "last_seen_at": "2026-12-17T19:01:03.504961"
+      "last_seen_at": "2026-12-18T19:01:02.779479"
     },
     {
       "id": 1209871,
@@ -2846,7 +3690,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:29:11.121796",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1209584,
@@ -2919,7 +3763,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:49:15.793567",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1209583,
@@ -2995,7 +3839,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:49:15.793567",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1209582,
@@ -3059,7 +3903,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:49:15.793567",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1207516,
@@ -3134,7 +3978,7 @@
       ],
       "posted_at": "2026-12-14T10:45:12",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-17T20:44:14.183726"
+      "last_seen_at": "2026-12-18T20:47:08.635465"
     },
     {
       "id": 1206884,
@@ -3205,7 +4049,7 @@
       ],
       "posted_at": "2026-12-14T10:45:12",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-17T19:18:53.737149"
+      "last_seen_at": "2026-12-18T19:18:59.992167"
     },
     {
       "id": 1207522,
@@ -3252,7 +4096,7 @@
       "skills": [],
       "posted_at": "2026-12-14T10:44:02",
       "first_seen_at": "2026-12-14T20:43:14.073079",
-      "last_seen_at": "2026-12-17T20:44:14.183726"
+      "last_seen_at": "2026-12-18T20:47:08.635465"
     },
     {
       "id": 1206888,
@@ -3301,7 +4145,7 @@
       "skills": [],
       "posted_at": "2026-12-14T10:44:02",
       "first_seen_at": "2026-12-14T19:24:41.569812",
-      "last_seen_at": "2026-12-17T19:18:53.737149"
+      "last_seen_at": "2026-12-18T19:18:59.992167"
     },
     {
       "id": 1206972,
@@ -3360,7 +4204,7 @@
       ],
       "posted_at": "2026-12-14T09:51:11",
       "first_seen_at": "2026-12-14T19:34:57.416833",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1207165,
@@ -3422,7 +4266,7 @@
       ],
       "posted_at": "2026-12-14T07:56:20",
       "first_seen_at": "2026-12-14T20:01:00.052200",
-      "last_seen_at": "2026-12-17T19:28:20.112987"
+      "last_seen_at": "2026-12-18T19:52:55.859694"
     },
     {
       "id": 1207834,
@@ -3481,7 +4325,7 @@
       ],
       "posted_at": "2026-12-14T07:12:05",
       "first_seen_at": "2026-12-14T21:15:47.928085",
-      "last_seen_at": "2026-12-17T21:12:42.501991"
+      "last_seen_at": "2026-12-18T21:16:47.942454"
     },
     {
       "id": 1206623,
@@ -3552,7 +4396,7 @@
       ],
       "posted_at": "2026-12-14T03:03:10.846000",
       "first_seen_at": "2026-12-14T19:19:35.940417",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1208216,
@@ -3609,7 +4453,70 @@
       ],
       "posted_at": "2026-12-14T01:58:03",
       "first_seen_at": "2026-12-14T21:34:19.382417",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
+    },
+    {
+      "id": 1215358,
+      "title": "AI for Science 实习生（数学 / 物理）",
+      "company": "MiniMax",
+      "brand": "MiniMax",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vJCMU16IhtC1R9FV244M06J.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7719077717815576875/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "算法研究员",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学与应用数学"
+      ],
+      "graduation_requirement": "基础数学、应用数学、理论物理、计算物理、统计物理等数学与物理相关学科（含 AI for Science 交叉方向）的在读博士生。",
+      "major_requirement": "基础数学、应用数学、理论物理、计算物理、统计物理等数学与物理相关学科（含 AI for Science 交叉方向）的在读博士生。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python",
+        "编程与工程实践能力",
+        "研究原型开发",
+        "数据分析",
+        "大模型与 Agent",
+        "大模型应用",
+        "工具调用",
+        "Agent 工作流构建",
+        "英文文献阅读",
+        "技术表达"
+      ],
+      "posted_at": "2026-12-14T01:18:40.326000",
+      "first_seen_at": "2026-12-18T19:21:35.605894",
+      "last_seen_at": "2026-12-18T19:46:01.124417"
     },
     {
       "id": 1207474,
@@ -3665,7 +4572,7 @@
       ],
       "posted_at": "2026-12-13T23:40:54",
       "first_seen_at": "2026-12-14T20:42:46.425751",
-      "last_seen_at": "2026-12-17T20:52:52.205967"
+      "last_seen_at": "2026-12-18T19:06:55.898148"
     },
     {
       "id": 1206541,
@@ -3724,7 +4631,7 @@
       ],
       "posted_at": "2026-12-13T22:55:24.119000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1207762,
@@ -3794,7 +4701,7 @@
       ],
       "posted_at": "2026-12-13T22:49:22.265000",
       "first_seen_at": "2026-12-14T21:06:21.190807",
-      "last_seen_at": "2026-12-17T20:36:20.280398"
+      "last_seen_at": "2026-12-18T20:46:23.100649"
     },
     {
       "id": 1207264,
@@ -3873,7 +4780,7 @@
       ],
       "posted_at": "2026-12-13T22:48:19",
       "first_seen_at": "2026-12-14T20:07:13.714124",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1206546,
@@ -3946,70 +4853,7 @@
       ],
       "posted_at": "2026-12-13T22:06:16.451000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
-    },
-    {
-      "id": 1206363,
-      "title": "Student Intern-",
-      "company": "Siemens Digital Industries Software",
-      "brand": "Siemens Digital Industries Software",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3hwpE41Q54OZ2DOukG2bllhu.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://jobs.siemens.com.cn/siemens/position/detail?currentLang=zh_CN&positionId=6b2262d25643cc5f6a5a1512&recruitmentType=INTERNSHIPRECRUITMENT",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "算法工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": "Student Interns integrate classroom studies with learning through productive work experiences in a field related to a student's academic or career goals.",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI in CAD technology",
-        "CAD models（STEP、IGES、Parasolid formats）",
-        "engineering drawings（DWG/DXF）",
-        "point clouds",
-        "voxel grids",
-        "B-Rep graph structures",
-        "symbols and dimensions in 2D drawings",
-        "open-source algorithms",
-        "model training",
-        "hyperparameters",
-        "overfitting",
-        "AI accuracy on CAD-specific tasks",
-        "AI-assisted workflows"
-      ],
-      "posted_at": "2026-12-13T16:00:00",
-      "first_seen_at": "2026-12-14T19:11:02.503549",
-      "last_seen_at": "2026-12-17T21:03:56.663646"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1208255,
@@ -4067,7 +4911,7 @@
       ],
       "posted_at": "2026-12-12T16:00:00",
       "first_seen_at": "2026-12-14T21:12:47.612667",
-      "last_seen_at": "2026-12-17T21:03:06.252424"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1204303,
@@ -4132,7 +4976,7 @@
       ],
       "posted_at": "2026-12-11T13:18:32",
       "first_seen_at": "2026-12-11T19:34:33.007183",
-      "last_seen_at": "2026-12-17T19:03:02.671606"
+      "last_seen_at": "2026-12-18T19:02:51.137700"
     },
     {
       "id": 1203645,
@@ -4195,7 +5039,7 @@
       ],
       "posted_at": "2026-12-11T09:07:34",
       "first_seen_at": "2026-12-11T14:30:59.105288",
-      "last_seen_at": "2026-12-17T20:04:40.008440"
+      "last_seen_at": "2026-12-18T20:13:20.007160"
     },
     {
       "id": 1205131,
@@ -4256,7 +5100,7 @@
       ],
       "posted_at": "2026-12-11T05:31:03",
       "first_seen_at": "2026-12-11T21:01:11.792503",
-      "last_seen_at": "2026-12-17T20:06:34.838795"
+      "last_seen_at": "2026-12-18T20:10:54.963958"
     },
     {
       "id": 1205133,
@@ -4324,7 +5168,7 @@
       ],
       "posted_at": "2026-12-11T04:33:49",
       "first_seen_at": "2026-12-11T21:01:11.792503",
-      "last_seen_at": "2026-12-17T20:06:34.838795"
+      "last_seen_at": "2026-12-18T20:10:54.963958"
     },
     {
       "id": 1203496,
@@ -4392,73 +5236,7 @@
       ],
       "posted_at": "2026-12-11T01:42:30",
       "first_seen_at": "2026-12-11T09:28:01.219490",
-      "last_seen_at": "2026-12-17T22:26:38.715779"
-    },
-    {
-      "id": 1205414,
-      "title": "应用算法实习生（增长方向）",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33736",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "机器学习",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "统计学类",
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、数学、统计等相关专业，机器学习、深度学习、人工智能等方向的硕士或博士优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常用机器学习算法",
-        "因果推断或 uplift 建模方法",
-        "时序预测或回归类模型",
-        "大模型的微调和训练方法",
-        "Agent 的相关技术，如工具调用、规划、检索增强",
-        "算法和编程能力",
-        "Python、Java 或 C++ 中的一门以上",
-        "Hive、Spark 等大数据处理工具",
-        "主流深度学习框架"
-      ],
-      "posted_at": "2026-12-10T22:10:51",
-      "first_seen_at": "2026-12-11T21:07:48.283417",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T22:36:57.309558"
     },
     {
       "id": 1203970,
@@ -4528,7 +5306,7 @@
       ],
       "posted_at": "2026-12-10T21:34:23.159000",
       "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1203973,
@@ -4595,7 +5373,7 @@
       ],
       "posted_at": "2026-12-10T21:10:09.056000",
       "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1204564,
@@ -4661,7 +5439,7 @@
       ],
       "posted_at": "2026-12-10T18:25:32",
       "first_seen_at": "2026-12-11T19:52:52.162600",
-      "last_seen_at": "2026-12-17T20:38:53.078563"
+      "last_seen_at": "2026-12-18T19:37:17.061136"
     },
     {
       "id": 1204220,
@@ -4723,7 +5501,7 @@
       ],
       "posted_at": "2026-12-10T17:57:25.476000",
       "first_seen_at": "2026-12-11T19:28:38.239026",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1205090,
@@ -4770,7 +5548,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-17T20:33:00.989286"
+      "last_seen_at": "2026-12-18T20:57:07.235661"
     },
     {
       "id": 1205088,
@@ -4819,7 +5597,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-17T20:33:00.989286"
+      "last_seen_at": "2026-12-18T20:57:07.235661"
     },
     {
       "id": 1205085,
@@ -4865,7 +5643,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-17T20:33:00.989286"
+      "last_seen_at": "2026-12-18T20:57:07.235661"
     },
     {
       "id": 1205078,
@@ -4911,62 +5689,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-17T20:33:00.989286"
-    },
-    {
-      "id": 1204704,
-      "title": "AI赋能工程师-实习生",
-      "company": "ABB",
-      "brand": "ABB",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.abb/china/zh/job/ABB1GLOBALJR00056397EXTERNALZHCHINA/AI赋能工程师-实习生",
-      "status": "open",
-      "cities": [
-        "厦门"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "厦门"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "算法工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "电气类",
-        "人工智能"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "电气、人工智能或相关专业本科及以上学历，硕士优先。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各类 AI 工具",
-        "英语流利"
-      ],
-      "posted_at": "2026-12-10T16:00:00",
-      "first_seen_at": "2026-12-11T20:09:35.923621",
-      "last_seen_at": "2026-12-17T20:35:10.542544"
+      "last_seen_at": "2026-12-18T20:57:07.235661"
     },
     {
       "id": 1204325,
@@ -5017,7 +5740,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:37:32.818886",
-      "last_seen_at": "2026-12-17T19:26:22.351106"
+      "last_seen_at": "2026-12-18T19:27:03.353827"
     },
     {
       "id": 1202570,
@@ -5087,7 +5810,7 @@
       ],
       "posted_at": "2026-12-10T08:12:52",
       "first_seen_at": "2026-12-10T20:45:57.863443",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1202053,
@@ -5152,64 +5875,7 @@
       ],
       "posted_at": "2026-12-10T06:36:11",
       "first_seen_at": "2026-12-10T19:38:05.028443",
-      "last_seen_at": "2026-12-17T19:17:16.058476"
-    },
-    {
-      "id": 1203104,
-      "title": "计算机视觉算法研发工程师-CR",
-      "company": "博世亚太研究院",
-      "brand": "博世",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/500dd9a1-1e32-4eff-9f80-4769066f8da2",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "图像算法",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "在读硕士或博士",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "经典的图像检测、分割和分类算法",
-        "图像处理",
-        "OpenCV",
-        "Python编程语言",
-        "深度学习开发框架",
-        "PyTorch",
-        "英文读写能力"
-      ],
-      "posted_at": "2026-12-10T03:28:01",
-      "first_seen_at": "2026-12-11T04:54:12.074288",
-      "last_seen_at": "2026-12-17T21:15:03.565150"
+      "last_seen_at": "2026-12-18T19:17:45.103205"
     },
     {
       "id": 1203152,
@@ -5292,7 +5958,7 @@
       ],
       "posted_at": "2026-12-10T02:24:19",
       "first_seen_at": "2026-12-11T05:01:26.334235",
-      "last_seen_at": "2026-12-17T20:39:58.649565"
+      "last_seen_at": "2026-12-18T20:40:43.058783"
     },
     {
       "id": 1202115,
@@ -5357,7 +6023,67 @@
       ],
       "posted_at": "2026-12-10T01:20:21.780000",
       "first_seen_at": "2026-12-10T19:50:34.902786",
-      "last_seen_at": "2026-12-17T19:33:00.413956"
+      "last_seen_at": "2026-12-18T19:35:51.360647"
+    },
+    {
+      "id": 1215353,
+      "title": "大模型应用研发工程师",
+      "company": "小米集团",
+      "brand": "小米",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://mi.jobs.feishu.cn/internship/position/7717573320258717994/detail",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "机器人工程",
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机、数学、机器学习、机器人、自动驾驶或相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "C++或Python语言知识及熟练运用",
+        "数据结构与算法知识",
+        "大模型应用开发经验",
+        "agentic code 开发经验",
+        "agent/skill/MCP 等相关技能"
+      ],
+      "posted_at": "2026-12-09T23:29:50.821000",
+      "first_seen_at": "2026-12-18T19:21:04.443503",
+      "last_seen_at": "2026-12-18T19:45:30.536775"
     },
     {
       "id": 1201957,
@@ -5422,7 +6148,7 @@
       ],
       "posted_at": "2026-12-09T21:33:34.839000",
       "first_seen_at": "2026-12-10T19:29:29.128725",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1202101,
@@ -5490,7 +6216,7 @@
       ],
       "posted_at": "2026-12-09T20:06:46.741000",
       "first_seen_at": "2026-12-10T19:47:16.240445",
-      "last_seen_at": "2026-12-17T19:30:45.641872"
+      "last_seen_at": "2026-12-18T19:33:26.803638"
     },
     {
       "id": 1202100,
@@ -5555,7 +6281,7 @@
       ],
       "posted_at": "2026-12-09T20:06:46.741000",
       "first_seen_at": "2026-12-10T19:47:11.301956",
-      "last_seen_at": "2026-12-17T19:30:40.971333"
+      "last_seen_at": "2026-12-18T19:33:21.177010"
     },
     {
       "id": 1209345,
@@ -5616,7 +6342,7 @@
       ],
       "posted_at": "2026-12-09T18:08:56.088000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-17T19:22:59.401181"
+      "last_seen_at": "2026-12-18T19:25:50.832829"
     },
     {
       "id": 1209117,
@@ -5680,7 +6406,7 @@
       ],
       "posted_at": "2026-12-09T18:08:56.088000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-17T19:21:46.627187"
+      "last_seen_at": "2026-12-18T19:24:56.046371"
     },
     {
       "id": 1209352,
@@ -5736,7 +6462,7 @@
       ],
       "posted_at": "2026-12-09T18:08:20.861000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-17T19:22:59.401181"
+      "last_seen_at": "2026-12-18T19:25:50.832829"
     },
     {
       "id": 1209124,
@@ -5791,7 +6517,7 @@
       ],
       "posted_at": "2026-12-09T18:08:20.861000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-17T19:21:46.627187"
+      "last_seen_at": "2026-12-18T19:24:56.046371"
     },
     {
       "id": 1202687,
@@ -5846,7 +6572,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:55:21.275468",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1199086,
@@ -5915,7 +6641,7 @@
       ],
       "posted_at": "2026-12-09T10:32:27",
       "first_seen_at": "2026-12-09T19:22:52.150683",
-      "last_seen_at": "2026-12-17T19:12:59.542413"
+      "last_seen_at": "2026-12-18T19:13:01.203785"
     },
     {
       "id": 1199002,
@@ -5979,7 +6705,7 @@
       ],
       "posted_at": "2026-12-09T04:24:15.855000",
       "first_seen_at": "2026-12-09T19:14:12.729763",
-      "last_seen_at": "2026-12-17T19:08:48.448703"
+      "last_seen_at": "2026-12-18T19:11:32.490933"
     },
     {
       "id": 1201329,
@@ -6047,7 +6773,7 @@
       ],
       "posted_at": "2026-12-09T02:45:18",
       "first_seen_at": "2026-12-09T21:57:57.752824",
-      "last_seen_at": "2026-12-17T20:54:21.921653"
+      "last_seen_at": "2026-12-18T20:54:23.047318"
     },
     {
       "id": 1199077,
@@ -6100,7 +6826,7 @@
       ],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:20:11.253202",
-      "last_seen_at": "2026-12-17T19:54:02.327066"
+      "last_seen_at": "2026-12-18T19:41:11.518129"
     },
     {
       "id": 1200377,
@@ -6163,7 +6889,7 @@
       ],
       "posted_at": "2026-12-08T08:27:27",
       "first_seen_at": "2026-12-09T20:38:54.943503",
-      "last_seen_at": "2026-12-17T19:24:48.232682"
+      "last_seen_at": "2026-12-18T19:25:35.470209"
     },
     {
       "id": 1197950,
@@ -6221,7 +6947,7 @@
       ],
       "posted_at": "2026-12-08T06:52:38",
       "first_seen_at": "2026-12-08T20:27:58.043651",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1197006,
@@ -6282,7 +7008,7 @@
       ],
       "posted_at": "2026-12-08T03:34:09.087000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1200029,
@@ -6338,7 +7064,7 @@
       ],
       "posted_at": "2026-12-08T03:24:06",
       "first_seen_at": "2026-12-09T20:15:57.746109",
-      "last_seen_at": "2026-12-17T19:43:23.189964"
+      "last_seen_at": "2026-12-18T19:45:37.129698"
     },
     {
       "id": 1200066,
@@ -6408,7 +7134,7 @@
       ],
       "posted_at": "2026-12-08T03:14:56",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-17T19:46:35.078584"
+      "last_seen_at": "2026-12-18T19:49:05.373445"
     },
     {
       "id": 1200065,
@@ -6473,7 +7199,7 @@
       ],
       "posted_at": "2026-12-08T03:13:03",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-17T19:46:35.078584"
+      "last_seen_at": "2026-12-18T19:49:05.373445"
     },
     {
       "id": 1197779,
@@ -6533,7 +7259,7 @@
       ],
       "posted_at": "2026-12-07T19:46:13",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-17T20:38:53.078563"
+      "last_seen_at": "2026-12-18T19:37:17.061136"
     },
     {
       "id": 1197784,
@@ -6590,7 +7316,7 @@
       ],
       "posted_at": "2026-12-07T19:21:59",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-17T20:38:53.078563"
+      "last_seen_at": "2026-12-18T19:37:17.061136"
     },
     {
       "id": 1207804,
@@ -6653,7 +7379,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-14T21:11:33.024606",
-      "last_seen_at": "2026-12-17T20:33:36.710740"
+      "last_seen_at": "2026-12-18T20:28:45.625213"
     },
     {
       "id": 1204521,
@@ -6723,7 +7449,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-11T19:50:37.121311",
-      "last_seen_at": "2026-12-17T19:28:19.556772"
+      "last_seen_at": "2026-12-18T19:50:19.659257"
     },
     {
       "id": 1204520,
@@ -6781,7 +7507,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-11T19:50:37.121311",
-      "last_seen_at": "2026-12-17T19:28:19.556772"
+      "last_seen_at": "2026-12-18T19:50:19.659257"
     },
     {
       "id": 1197945,
@@ -6843,7 +7569,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:24:59.747513",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1195551,
@@ -6928,7 +7654,7 @@
       ],
       "posted_at": "2026-12-07T11:07:12",
       "first_seen_at": "2026-12-07T20:35:52.528000",
-      "last_seen_at": "2026-12-17T19:25:29.799803"
+      "last_seen_at": "2026-12-18T19:28:40.185873"
     },
     {
       "id": 1195542,
@@ -6988,7 +7714,7 @@
       ],
       "posted_at": "2026-12-07T11:00:45",
       "first_seen_at": "2026-12-07T20:35:52.528000",
-      "last_seen_at": "2026-12-17T19:25:29.799803"
+      "last_seen_at": "2026-12-18T19:28:40.185873"
     },
     {
       "id": 1195559,
@@ -7071,7 +7797,7 @@
       ],
       "posted_at": "2026-12-07T10:59:54",
       "first_seen_at": "2026-12-07T20:35:52.528000",
-      "last_seen_at": "2026-12-17T19:25:29.799803"
+      "last_seen_at": "2026-12-18T19:28:40.185873"
     },
     {
       "id": 1195651,
@@ -7131,7 +7857,7 @@
       ],
       "posted_at": "2026-12-07T10:40:50",
       "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1197533,
@@ -7190,7 +7916,7 @@
       ],
       "posted_at": "2026-12-07T08:08:55",
       "first_seen_at": "2026-12-08T19:59:33.776278",
-      "last_seen_at": "2026-12-17T20:24:41.689896"
+      "last_seen_at": "2026-12-18T20:29:28.506394"
     },
     {
       "id": 1195656,
@@ -7250,7 +7976,7 @@
       ],
       "posted_at": "2026-12-07T08:00:27",
       "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1194962,
@@ -7311,7 +8037,7 @@
       ],
       "posted_at": "2026-12-07T01:25:05.697000",
       "first_seen_at": "2026-12-07T19:40:12.230650",
-      "last_seen_at": "2026-12-17T19:26:33.457392"
+      "last_seen_at": "2026-12-18T19:29:15.147346"
     },
     {
       "id": 1195158,
@@ -7362,7 +8088,7 @@
       ],
       "posted_at": "2026-12-07T00:49:46",
       "first_seen_at": "2026-12-07T19:59:28.484867",
-      "last_seen_at": "2026-12-17T21:16:41.063158"
+      "last_seen_at": "2026-12-18T21:18:24.905277"
     },
     {
       "id": 1194763,
@@ -7431,7 +8157,7 @@
       ],
       "posted_at": "2026-12-07T00:18:30.097000",
       "first_seen_at": "2026-12-07T19:29:42.613910",
-      "last_seen_at": "2026-12-17T19:19:15.391385"
+      "last_seen_at": "2026-12-18T19:21:28.532099"
     },
     {
       "id": 1194241,
@@ -7505,68 +8231,7 @@
       ],
       "posted_at": "2026-12-06T19:02:43.599000",
       "first_seen_at": "2026-12-07T19:01:26.296921",
-      "last_seen_at": "2026-12-17T19:01:33.078354"
-    },
-    {
-      "id": 1194740,
-      "title": "感知算法实习生",
-      "company": "小米集团",
-      "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://mi.jobs.feishu.cn/internship/position/7716386767045282086/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "信息工程",
-        "人工智能",
-        "机器人工程",
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士及以上学历，人工智能、计算机科学、电子、信息工程、机器人等专业，有C++/python开发经验",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C++/python开发经验",
-        "深度学习框架，如Tensorflow、PyTorch等",
-        "深度学习",
-        "各种神经网络及背后数学原理"
-      ],
-      "posted_at": "2026-12-06T18:43:12.708000",
-      "first_seen_at": "2026-12-07T19:29:24.385280",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:01:39.314601"
     },
     {
       "id": 1196071,
@@ -7632,7 +8297,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T21:04:35.428653",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1192099,
@@ -7693,7 +8358,7 @@
       ],
       "posted_at": "2026-12-04T10:47:08",
       "first_seen_at": "2026-12-04T19:28:56.584037",
-      "last_seen_at": "2026-12-17T19:01:08.683114"
+      "last_seen_at": "2026-12-18T19:01:07.880924"
     },
     {
       "id": 1193715,
@@ -7750,7 +8415,7 @@
       ],
       "posted_at": "2026-12-04T10:29:53",
       "first_seen_at": "2026-12-04T22:09:56.056410",
-      "last_seen_at": "2026-12-17T20:44:21.748330"
+      "last_seen_at": "2026-12-18T20:44:23.922626"
     },
     {
       "id": 1192366,
@@ -7828,7 +8493,7 @@
       ],
       "posted_at": "2026-12-04T10:02:24",
       "first_seen_at": "2026-12-04T19:49:25.312924",
-      "last_seen_at": "2026-12-17T19:28:20.112987"
+      "last_seen_at": "2026-12-18T19:52:55.859694"
     },
     {
       "id": 1193055,
@@ -7891,7 +8556,7 @@
       ],
       "posted_at": "2026-12-04T09:29:40",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1192742,
@@ -7949,7 +8614,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1187284,
@@ -8022,7 +8687,7 @@
       ],
       "posted_at": "2026-12-03T10:52:47",
       "first_seen_at": "2026-12-03T17:29:35.117076",
-      "last_seen_at": "2026-12-17T19:28:20.112987"
+      "last_seen_at": "2026-12-18T19:52:55.859694"
     },
     {
       "id": 1183867,
@@ -8081,7 +8746,7 @@
       ],
       "posted_at": "2026-12-03T06:28:40",
       "first_seen_at": "2026-12-03T16:01:51.158165",
-      "last_seen_at": "2026-12-17T19:03:02.671606"
+      "last_seen_at": "2026-12-18T19:02:51.137700"
     },
     {
       "id": 1186537,
@@ -8157,7 +8822,7 @@
       ],
       "posted_at": "2026-12-03T03:50:26.979000",
       "first_seen_at": "2026-12-03T16:50:54.970387",
-      "last_seen_at": "2026-12-17T19:33:00.413956"
+      "last_seen_at": "2026-12-18T19:35:51.360647"
     },
     {
       "id": 1187297,
@@ -8223,7 +8888,7 @@
       ],
       "posted_at": "2026-12-03T03:25:39",
       "first_seen_at": "2026-12-03T17:29:35.117076",
-      "last_seen_at": "2026-12-17T19:28:20.112987"
+      "last_seen_at": "2026-12-18T19:52:55.859694"
     },
     {
       "id": 1187476,
@@ -8294,7 +8959,7 @@
       ],
       "posted_at": "2026-12-03T01:55:34",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-17T20:34:20.863637"
+      "last_seen_at": "2026-12-18T20:44:24.228171"
     },
     {
       "id": 1185552,
@@ -8360,7 +9025,7 @@
       ],
       "posted_at": "2026-12-03T00:21:27.466000",
       "first_seen_at": "2026-12-03T16:27:36.111387",
-      "last_seen_at": "2026-12-17T19:18:11.309270"
+      "last_seen_at": "2026-12-18T19:21:23.228451"
     },
     {
       "id": 1186538,
@@ -8428,7 +9093,7 @@
       ],
       "posted_at": "2026-12-02T23:49:42.110000",
       "first_seen_at": "2026-12-03T16:50:54.970387",
-      "last_seen_at": "2026-12-17T19:33:00.413956"
+      "last_seen_at": "2026-12-18T19:35:51.360647"
     },
     {
       "id": 1184837,
@@ -8484,7 +9149,7 @@
       ],
       "posted_at": "2026-12-02T22:32:37.944000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1194519,
@@ -8543,7 +9208,7 @@
       ],
       "posted_at": "2026-12-02T19:37:14.837000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1189255,
@@ -8604,7 +9269,7 @@
       ],
       "posted_at": "2026-12-02T17:58:25",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-17T20:38:53.078563"
+      "last_seen_at": "2026-12-18T19:37:17.061136"
     },
     {
       "id": 1190470,
@@ -8672,7 +9337,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1190461,
@@ -8736,7 +9401,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T18:49:59.200194",
-      "last_seen_at": "2026-12-17T21:00:22.606631"
+      "last_seen_at": "2026-12-18T20:43:15.138854"
     },
     {
       "id": 1187597,
@@ -8795,7 +9460,7 @@
       ],
       "posted_at": "2026-12-02T12:56:35.696000",
       "first_seen_at": "2026-12-03T17:40:52.716980",
-      "last_seen_at": "2026-12-17T19:28:20.613668"
+      "last_seen_at": "2026-12-18T19:58:54.555701"
     },
     {
       "id": 1187598,
@@ -8844,7 +9509,7 @@
       ],
       "posted_at": "2026-12-02T12:56:27.862000",
       "first_seen_at": "2026-12-03T17:40:52.716980",
-      "last_seen_at": "2026-12-17T19:28:20.613668"
+      "last_seen_at": "2026-12-18T19:58:54.555701"
     },
     {
       "id": 1187478,
@@ -8903,7 +9568,7 @@
       ],
       "posted_at": "2026-12-02T09:43:26",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-17T20:34:20.863637"
+      "last_seen_at": "2026-12-18T20:44:24.228171"
     },
     {
       "id": 1187479,
@@ -8966,7 +9631,7 @@
       ],
       "posted_at": "2026-12-02T09:34:02",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-17T20:34:20.863637"
+      "last_seen_at": "2026-12-18T20:44:24.228171"
     },
     {
       "id": 1187480,
@@ -9039,7 +9704,7 @@
       ],
       "posted_at": "2026-12-02T09:31:14",
       "first_seen_at": "2026-12-03T17:37:54.246475",
-      "last_seen_at": "2026-12-17T20:34:20.863637"
+      "last_seen_at": "2026-12-18T20:44:24.228171"
     },
     {
       "id": 1189545,
@@ -9081,7 +9746,7 @@
       "skills": [],
       "posted_at": "2026-12-02T08:17:08",
       "first_seen_at": "2026-12-03T18:17:30.880041",
-      "last_seen_at": "2026-12-17T20:21:57.737763"
+      "last_seen_at": "2026-12-18T20:25:42.124265"
     },
     {
       "id": 1191235,
@@ -9124,7 +9789,7 @@
       "skills": [],
       "posted_at": "2026-12-02T06:14:58",
       "first_seen_at": "2026-12-03T19:30:28.642479",
-      "last_seen_at": "2026-12-17T20:44:21.748330"
+      "last_seen_at": "2026-12-18T20:44:23.922626"
     },
     {
       "id": 1191214,
@@ -9175,7 +9840,7 @@
       "skills": [],
       "posted_at": "2026-12-02T03:54:01",
       "first_seen_at": "2026-12-03T19:27:55.878544",
-      "last_seen_at": "2026-12-17T20:34:21.248696"
+      "last_seen_at": "2026-12-18T20:33:00.593570"
     },
     {
       "id": 1193674,
@@ -9234,7 +9899,7 @@
       ],
       "posted_at": "2026-12-02T03:14:19",
       "first_seen_at": "2026-12-04T22:01:47.288168",
-      "last_seen_at": "2026-12-17T22:12:22.587921"
+      "last_seen_at": "2026-12-18T22:20:39.912675"
     },
     {
       "id": 1189591,
@@ -9294,7 +9959,7 @@
       ],
       "posted_at": "2026-12-02T01:53:43",
       "first_seen_at": "2026-12-03T18:19:40.520755",
-      "last_seen_at": "2026-12-17T21:06:21.528918"
+      "last_seen_at": "2026-12-18T21:16:21.914460"
     },
     {
       "id": 1190242,
@@ -9355,7 +10020,7 @@
       ],
       "posted_at": "2026-12-02T01:50:27",
       "first_seen_at": "2026-12-03T18:37:07.263072",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1183918,
@@ -9434,7 +10099,7 @@
       ],
       "posted_at": "2026-12-01T18:02:06.564000",
       "first_seen_at": "2026-12-03T16:02:38.559753",
-      "last_seen_at": "2026-12-17T19:01:37.676491"
+      "last_seen_at": "2026-12-18T19:01:46.227936"
     },
     {
       "id": 1189444,
@@ -9500,7 +10165,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T18:13:51.769143",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1187119,
@@ -9564,7 +10229,7 @@
       ],
       "posted_at": "2026-12-01T08:45:16",
       "first_seen_at": "2026-12-03T17:23:18.716677",
-      "last_seen_at": "2026-12-17T20:32:46.598900"
+      "last_seen_at": "2026-12-18T20:42:29.046412"
     },
     {
       "id": 1189004,
@@ -9620,56 +10285,7 @@
       ],
       "posted_at": "2026-12-01T08:37:04",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1185514,
-      "title": "AI Development Intern-PT",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/168626#/job/f714d63e-839d-4bd6-b2e9-c9e0ead6bba3",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "图像算法",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "人工智能",
-        "自动化",
-        "计算机类"
-      ],
-      "graduation_requirement": "计算机、人工智能、自动化等相关专业本科或硕士在读；",
-      "major_requirement": "计算机、人工智能、自动化等相关专业本科或硕士在读；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python",
-        "深度学习",
-        "计算机视觉"
-      ],
-      "posted_at": "2026-12-01T07:29:21",
-      "first_seen_at": "2026-12-03T16:26:16.647321",
-      "last_seen_at": "2026-12-17T19:03:28.466737"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1191452,
@@ -9733,7 +10349,7 @@
       ],
       "posted_at": "2026-12-01T06:56:30",
       "first_seen_at": "2026-12-03T19:53:21.542187",
-      "last_seen_at": "2026-12-17T22:23:24.981066"
+      "last_seen_at": "2026-12-18T22:32:56.702215"
     },
     {
       "id": 1191454,
@@ -9802,7 +10418,7 @@
       ],
       "posted_at": "2026-12-01T06:45:11",
       "first_seen_at": "2026-12-03T19:53:21.542187",
-      "last_seen_at": "2026-12-17T22:22:24.210573"
+      "last_seen_at": "2026-12-18T22:32:56.702215"
     },
     {
       "id": 1185969,
@@ -9868,7 +10484,7 @@
       ],
       "posted_at": "2026-12-01T03:24:05",
       "first_seen_at": "2026-12-03T16:33:18.139691",
-      "last_seen_at": "2026-12-17T19:21:23.406983"
+      "last_seen_at": "2026-12-18T19:22:45.097021"
     },
     {
       "id": 1187267,
@@ -9929,7 +10545,7 @@
       ],
       "posted_at": "2026-12-01T02:41:21",
       "first_seen_at": "2026-12-03T17:27:47.952120",
-      "last_seen_at": "2026-12-17T20:36:50.293166"
+      "last_seen_at": "2026-12-18T20:47:00.075347"
     },
     {
       "id": 1191408,
@@ -9998,7 +10614,7 @@
       ],
       "posted_at": "2026-12-01T02:08:40",
       "first_seen_at": "2026-12-03T19:45:46.648855",
-      "last_seen_at": "2026-12-17T22:14:37.301388"
+      "last_seen_at": "2026-12-18T22:23:08.999413"
     },
     {
       "id": 1190095,
@@ -10059,7 +10675,7 @@
       ],
       "posted_at": "2026-12-01T01:30:04.647000",
       "first_seen_at": "2026-12-03T18:39:58.363426",
-      "last_seen_at": "2026-12-17T20:42:51.407960"
+      "last_seen_at": "2026-12-18T20:58:23.608926"
     },
     {
       "id": 1190099,
@@ -10120,7 +10736,7 @@
       ],
       "posted_at": "2026-12-01T01:28:20.723000",
       "first_seen_at": "2026-12-03T18:39:58.363426",
-      "last_seen_at": "2026-12-17T20:42:51.407960"
+      "last_seen_at": "2026-12-18T20:58:23.608926"
     },
     {
       "id": 1185871,
@@ -10186,7 +10802,7 @@
       ],
       "posted_at": "2026-11-30T23:22:49.256000",
       "first_seen_at": "2026-12-03T16:30:38.829564",
-      "last_seen_at": "2026-12-17T19:19:39.756672"
+      "last_seen_at": "2026-12-18T19:22:02.098874"
     },
     {
       "id": 1185768,
@@ -10252,7 +10868,7 @@
       ],
       "posted_at": "2026-11-30T23:22:49.256000",
       "first_seen_at": "2026-12-03T16:30:02.339887",
-      "last_seen_at": "2026-12-17T19:19:15.391385"
+      "last_seen_at": "2026-12-18T19:21:28.532099"
     },
     {
       "id": 1185751,
@@ -10318,7 +10934,7 @@
       ],
       "posted_at": "2026-11-30T23:22:49.256000",
       "first_seen_at": "2026-12-03T16:29:58.129359",
-      "last_seen_at": "2026-12-17T19:19:13.478100"
+      "last_seen_at": "2026-12-18T19:21:26.520173"
     },
     {
       "id": 1183423,
@@ -10379,7 +10995,7 @@
       ],
       "posted_at": "2026-11-30T19:39:15",
       "first_seen_at": "2026-11-30T22:08:28.098271",
-      "last_seen_at": "2026-12-17T21:26:20.590202"
+      "last_seen_at": "2026-12-18T21:36:20.217458"
     },
     {
       "id": 1181633,
@@ -10437,7 +11053,7 @@
       ],
       "posted_at": "2026-11-30T17:19:34",
       "first_seen_at": "2026-11-30T19:38:06.135969",
-      "last_seen_at": "2026-12-17T20:48:44.947679"
+      "last_seen_at": "2026-12-18T20:53:04.840955"
     },
     {
       "id": 1191356,
@@ -10495,131 +11111,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T19:03:59.316978",
-      "last_seen_at": "2026-12-17T21:03:06.252424"
-    },
-    {
-      "id": 1183275,
-      "title": "计算机视觉应⽤开发⼯程师 （战略实习⽣）CR",
-      "company": "博世集团",
-      "brand": "博世",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/a7ba1c69-50d0-4ae0-a0c6-cd95fa535b3d",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "图像算法",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "本科⼤三/⼤四或研究⽣在读，⼀般就读于985/211、双⼀流⼯程，或海外知名⾼校⾼校计算机与电⼦相关专业。",
-      "major_requirement": "本科⼤三/⼤四或研究⽣在读，⼀般就读于985/211、双⼀流⼯程，或海外知名⾼校⾼校计算机与电⼦相关专业。",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python",
-        "后端开发",
-        "Agent Harness框架",
-        "基于Harness进行协同编程开发",
-        "树莓派或其他类似嵌入式设备（如Jetson Nano, Arduino）的开发流程",
-        "系统烧录",
-        "外设驱动",
-        "基础电路连接",
-        "计算机视觉基础知识",
-        "OpenCV等常见视觉库",
-        "TCP/IP、HTTP、MQTT等网络协议",
-        "局域网配置和网络问题诊断能力",
-        "Git进行版本控制"
-      ],
-      "posted_at": "2026-11-30T15:00:46",
-      "first_seen_at": "2026-11-30T21:48:42.606380",
-      "last_seen_at": "2026-12-17T21:15:03.565150"
-    },
-    {
-      "id": 1183276,
-      "title": "深度学习数据应⽤⽅向战略实习生 CR",
-      "company": "博世集团（Bosch Group）",
-      "brand": "博世",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/bosch/75909#/job/e6ea422b-c8ff-4e2c-b000-fbea80f6a33f",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "算法工程师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "在读硕⼠或博⼠。",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计算机视觉基础模型（CNN/Transformer）",
-        "模型推理、微调重训及评测",
-        "视觉-语言模型（VLMs）",
-        "大语言模型（LLMs）的应用生态",
-        "Prompt Engineering",
-        "LLM API集成",
-        "AI辅助开发工具（如Cursor、Copilot等）",
-        "\"Vibe Coding\"能力",
-        "图像数据处理与清洗技术",
-        "OpenCV",
-        "Python",
-        "深度学习框架（如PyTorch）",
-        "全栈工程能力",
-        "FastAPI",
-        "Gradio",
-        "Streamlit",
-        "英文读写能力"
-      ],
-      "posted_at": "2026-11-30T14:53:52",
-      "first_seen_at": "2026-11-30T21:48:42.606380",
-      "last_seen_at": "2026-12-17T21:15:03.565150"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1183183,
@@ -10678,7 +11170,7 @@
       ],
       "posted_at": "2026-11-30T13:45:59",
       "first_seen_at": "2026-11-30T21:38:11.676982",
-      "last_seen_at": "2026-12-17T20:57:01.776147"
+      "last_seen_at": "2026-12-18T21:02:37.472920"
     },
     {
       "id": 1183702,
@@ -10743,7 +11235,7 @@
       ],
       "posted_at": "2026-11-30T11:50:34",
       "first_seen_at": "2026-11-30T23:06:10.558622",
-      "last_seen_at": "2026-12-17T21:16:19.168355"
+      "last_seen_at": "2026-12-18T21:24:20.102011"
     },
     {
       "id": 1183758,
@@ -10810,7 +11302,7 @@
       ],
       "posted_at": "2026-11-30T11:15:47",
       "first_seen_at": "2026-11-30T23:16:51.211359",
-      "last_seen_at": "2026-12-17T22:24:45.295510"
+      "last_seen_at": "2026-12-18T22:34:49.067339"
     },
     {
       "id": 1183190,
@@ -10890,7 +11382,7 @@
       ],
       "posted_at": "2026-11-30T09:38:45.865000",
       "first_seen_at": "2026-11-30T21:38:36.996912",
-      "last_seen_at": "2026-12-17T19:06:55.322277"
+      "last_seen_at": "2026-12-18T19:09:01.352031"
     },
     {
       "id": 1182684,
@@ -10949,7 +11441,7 @@
       ],
       "posted_at": "2026-11-30T07:44:04.516000",
       "first_seen_at": "2026-11-30T21:09:04.464784",
-      "last_seen_at": "2026-12-17T19:01:33.078354"
+      "last_seen_at": "2026-12-18T19:01:39.314601"
     },
     {
       "id": 1180443,
@@ -11013,7 +11505,7 @@
       ],
       "posted_at": "2026-11-30T02:07:50.295000",
       "first_seen_at": "2026-11-30T19:00:18.141420",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1181740,
@@ -11075,7 +11567,7 @@
       ],
       "posted_at": "2026-11-30T01:11:45",
       "first_seen_at": "2026-11-30T19:44:57.271124",
-      "last_seen_at": "2026-12-17T19:30:21.047604"
+      "last_seen_at": "2026-12-18T19:31:17.634069"
     },
     {
       "id": 1179277,
@@ -11140,7 +11632,7 @@
       ],
       "posted_at": "2026-11-27T15:58:19",
       "first_seen_at": "2026-11-27T23:00:15.832134",
-      "last_seen_at": "2026-12-17T21:16:19.168355"
+      "last_seen_at": "2026-12-18T21:24:20.102011"
     },
     {
       "id": 1178761,
@@ -11191,393 +11683,7 @@
       ],
       "posted_at": "2026-11-27T14:52:20",
       "first_seen_at": "2026-11-27T21:31:05.009634",
-      "last_seen_at": "2026-12-17T20:06:34.838795"
-    },
-    {
-      "id": 1174199,
-      "title": "贵州省人工智能实验室-算法实习生",
-      "company": "贵州省人工智能实验室",
-      "brand": "贵州省人工智能实验室",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ibG0C34dquPQyTZG4FvrHb.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://wejob.chinatelecom.com.cn/wt/TELE/mobweb/v8/position/detail?postId=141710",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "在读硕士研究生及以上（含在读博士研究生）；\n实习时长：至少6个月，实习期内须为高校在读状态，实习期间提供实习补贴；",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "深度学习",
-        "大模型相关算法",
-        "算法研发",
-        "模型训练与推理优化",
-        "工程实现能力",
-        "视频生成模型",
-        "扩散Transformer模型",
-        "多模态",
-        "强化学习"
-      ],
-      "posted_at": "2026-11-26T11:35:05",
-      "first_seen_at": "2026-11-26T19:06:21.306416",
-      "last_seen_at": "2026-12-17T20:50:41.813316"
-    },
-    {
-      "id": 1175671,
-      "title": "多模态理解生成算法实习生（空间智能）",
-      "company": "商汤科技",
-      "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YejAT1RjIjLWDU8g1pMHcx.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sensetime.jobs.feishu.cn/edu/position/7712303389984655643/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "人工智能",
-        "自动化",
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机科学、人工智能、自动化、数学等相关专业本科及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "深度学习、计算机视觉及机器学习基础",
-        "Python",
-        "PyTorch",
-        "代码实现能力",
-        "统一多模态模型（如 SenseNova-U1）",
-        "多模态大模型（如 InternVL）",
-        "图像生成模型（如 FLUX）",
-        "视频生成模型（如 Wan）",
-        "空间智能方向的相关研究（如 SenseNova-SI）",
-        "英文文献阅读能力",
-        "科研能力"
-      ],
-      "posted_at": "2026-11-26T02:43:27.384000",
-      "first_seen_at": "2026-11-26T21:16:34.122087",
-      "last_seen_at": "2026-12-17T19:26:38.535073"
-    },
-    {
-      "id": 1174097,
-      "title": "大模型算法工程师（J107512）",
-      "company": "百度集团",
-      "brand": "百度集团",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://talent.baidu.com/jobs/detail/INTERN/55f7b7fa-531d-495a-bc81-5a322da876c4",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "大模型/多模态后训练技术",
-        "SFT",
-        "RL技术",
-        "大模型越狱攻击",
-        "智能体间接注入",
-        "实战攻防"
-      ],
-      "posted_at": "2026-11-26T00:00:00",
-      "first_seen_at": "2026-11-26T19:05:19.776191",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
-    },
-    {
-      "id": 1172887,
-      "title": "具身智能模型算法实习生",
-      "company": "它石智航",
-      "brand": "它石智航",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://tarsrobot.jobs.feishu.cn/021343/position/7711959236084156681/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "大模型算法",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "人工智能",
-        "自动化",
-        "机器人工程",
-        "计算机类"
-      ],
-      "graduation_requirement": "人工智能、计算机、机器人、自动化、计算机视觉等相关专业硕士及以上在读，届别不限，可连续实习四个月及以上。",
-      "major_requirement": "人工智能、计算机、机器人、自动化、计算机视觉等相关专业硕士及以上在读，届别不限，可连续实习四个月及以上。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "深度学习基础",
-        "Transformer",
-        "Diffusion/Flow Matching",
-        "行为克隆",
-        "强化学习",
-        "多模态模型",
-        "VLA",
-        "世界模型",
-        "Python",
-        "PyTorch",
-        "模型训练",
-        "调试",
-        "评估",
-        "实验复现",
-        "机器人感知",
-        "规划",
-        "控制",
-        "多传感器数据"
-      ],
-      "posted_at": "2026-11-25T07:09:31.933000",
-      "first_seen_at": "2026-11-25T21:31:24.774440",
-      "last_seen_at": "2026-12-17T19:28:44.427664"
-    },
-    {
-      "id": 1179730,
-      "title": "路径规划算法实习生",
-      "company": "创客工场",
-      "brand": "创客工场",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Yrk6k2Dn3fMEfsKqpT2lL.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://xtool.jobs.feishu.cn/index/position/7711982116486498586/detail",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "规控算法",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "机械电子工程",
-        "自动化",
-        "计算机类"
-      ],
-      "graduation_requirement": "本科或硕士在读",
-      "major_requirement": "本科或硕士在读，计算机、自动化、机械电子、应用数学等相关专业，或具备相应基础",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C++ 或 Python",
-        "常用数据结构与基础算法",
-        "阅读、修改和调试已有代码",
-        "二维坐标、向量及平移、旋转、缩放等基本几何变换"
-      ],
-      "posted_at": "2026-11-25T05:55:29.933000",
-      "first_seen_at": "2026-11-28T21:06:11.780267",
-      "last_seen_at": "2026-12-17T19:34:30.479947"
-    },
-    {
-      "id": 1168931,
-      "title": "数据挖掘实习生",
-      "company": "携程",
-      "brand": "携程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Jv96J1PJAMj1jjNTq3RpOLt.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/trip/70415#/job/8bbfb36a-94e8-49a9-a74f-c5a68ef3d091",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "数据挖掘",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "统计学类",
-        "人工智能",
-        "计算机类"
-      ],
-      "graduation_requirement": "计算机、人工智能、统计、数学等相关专业在校生，具备机器学习和数据分析基础。",
-      "major_requirement": "计算机、人工智能、统计、数学等相关专业在校生，具备机器学习和数据分析基础。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "机器学习和数据分析基础",
-        "Python",
-        "Pandas、scikit-learn、LightGBM",
-        "数据清洗、特征工程、模型训练及评估",
-        "类别不平衡、过拟合和数据泄露等常见问题",
-        "调用模型 API",
-        "Prompt 设计及结构化输出",
-        "指令微调、LoRA 等基本原理",
-        "Agent 基本架构",
-        "工具调用、知识库检索和工作流",
-        "SQL",
-        "多表关联查询",
-        "评测样本和指标设计"
-      ],
-      "posted_at": "2026-11-24T18:45:15",
-      "first_seen_at": "2026-11-24T21:08:35.173152",
-      "last_seen_at": "2026-12-17T20:28:44.185707"
+      "last_seen_at": "2026-12-18T20:10:54.963958"
     }
   ]
 }
